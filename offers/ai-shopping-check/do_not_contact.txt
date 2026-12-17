@@ -1,0 +1,2 @@
+# One company name or website per line. Lines starting with # are comments.
+# Add anyone you contact, or who says no. Example: example.com

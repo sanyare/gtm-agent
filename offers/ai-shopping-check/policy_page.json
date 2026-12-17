@@ -1,0 +1,7 @@
+{
+  "name": "returns policy",
+  "words": ["return", "refund", "exchange"],
+  "hubs": ["faq", "help", "customer", "support", "policies", "shipping"],
+  "paths": ["/policies/refund-policy", "/pages/returns", "/returns"],
+  "signs": ["days", "refund", "unworn", "unused", "original condition", "original packaging", "original payment", "tags attached", "final sale", "return label", "store credit", "non-returnable"]
+}

@@ -1,0 +1,193 @@
+{
+  "written_by": "Claude (Opus 5.5), from the saved pages, before any model was run. No person has checked it",
+  "written_on": "2026-12-17",
+  "companies": [
+    {
+      "name": "Allbirds",
+      "website": "https://allbirds.com/",
+      "pages_sha": "eff25a28b7e84cb466382fadc053c9036ba6b936025ce52d478529c0709bd2f3",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "yes",
+        "return_window": "yes",
+        "final_sale": "yes",
+        "return_fee": "yes",
+        "other_brands": "no",
+        "sells_to_business": "no"
+      },
+      "notes": "15 days in the policy text; one page title still says 30 days. Return shipping is deducted unless the shopper buys coverage."
+    },
+    {
+      "name": "Everlane",
+      "website": "https://everlane.com/",
+      "pages_sha": "7e524e5235ed32a5bf4a38c36fe43547a8f0359f070d2257543abd87cea9d123",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "yes",
+        "return_window": "unknown",
+        "final_sale": "unknown",
+        "return_fee": "unknown",
+        "other_brands": "no",
+        "sells_to_business": "no"
+      },
+      "notes": "Only a holiday return date is given, not a number of days. The return policy page was not loaded."
+    },
+    {
+      "name": "Glossier",
+      "website": "https://glossier.com/",
+      "pages_sha": "9da22a7afe8ba4ba970fe2103e7e041a5bb2638de05a640c6545cd912e262e4e",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "yes",
+        "return_window": "yes",
+        "final_sale": "yes",
+        "return_fee": "unknown",
+        "other_brands": "no",
+        "sells_to_business": "no"
+      },
+      "notes": "30 days. Merchandise, engraved items and gift cards are final sale. Delivery cost is not refunded, but no return fee is stated."
+    },
+    {
+      "name": "Rare Beauty",
+      "website": "https://rarebeauty.com/",
+      "pages_sha": "d3a6cc79f2cbea6f99973d9a9b3e3f38397b0fd54f1ed6fffebe3e3f9c3f667e",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "yes",
+        "return_window": "yes",
+        "final_sale": "unknown",
+        "return_fee": "unknown",
+        "other_brands": "no",
+        "sells_to_business": "no"
+      },
+      "notes": "30 days from placing the order. Borderline: no prepaid labels for U.S. territories, and no returns on orders shipped abroad; neither states a fee or a final sale item."
+    },
+    {
+      "name": "Steve Madden",
+      "website": "https://stevemadden.com/",
+      "pages_sha": "87c166fed1bc250f63ddffd96d1cef885f699fc4f30a1c80b13b8b2478a387d5",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "yes",
+        "return_window": "yes",
+        "final_sale": "yes",
+        "return_fee": "yes",
+        "other_brands": "no",
+        "sells_to_business": "no"
+      },
+      "notes": "30 days from delivery; clearance is final sale; $6.95 return fee."
+    },
+    {
+      "name": "Staud",
+      "website": "https://staud.clothing/",
+      "pages_sha": "e6deb11c6f0dd572e9bf07c216f93f1b62df7dfcab7443b4d4b93af3dc933de1",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "yes",
+        "return_window": "yes",
+        "final_sale": "yes",
+        "return_fee": "yes",
+        "other_brands": "no",
+        "sells_to_business": "no"
+      },
+      "notes": "14 days; final sale items; $10 restocking fee on mailed returns."
+    },
+    {
+      "name": "Outdoor Voices",
+      "website": "https://outdoorvoices.com/",
+      "pages_sha": "4fa5192c8e00522b78313f27985437cf2608564c4a6c70a588bec986a898bfb8",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "yes",
+        "return_window": "unknown",
+        "final_sale": "unknown",
+        "return_fee": "unknown",
+        "other_brands": "no",
+        "sells_to_business": "no"
+      },
+      "notes": "The returns page loaded without its policy text."
+    },
+    {
+      "name": "Brooklinen",
+      "website": "https://brooklinen.com/",
+      "pages_sha": "21c1ba044c1f770236dcb09e63906d9b99a64a42a34f4abb8acf56d97f278c68",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "no",
+        "return_window": "yes",
+        "final_sale": "yes",
+        "return_fee": "yes",
+        "other_brands": "no",
+        "sells_to_business": "no"
+      },
+      "notes": "Bedding and bath. 365 days; final sale items; $9.95 return fee."
+    },
+    {
+      "name": "Parachute",
+      "website": "https://parachutehome.com/",
+      "pages_sha": "aae56b707312eb300425388b8cc775be4d16ff1143d83f479e145b4e83dc5468",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "no",
+        "return_window": "yes",
+        "final_sale": "yes",
+        "return_fee": "yes",
+        "other_brands": "no",
+        "sells_to_business": "no"
+      },
+      "notes": "Bedding and home. 60 days; final sale items; $8 return fee by mail."
+    },
+    {
+      "name": "Zappos",
+      "website": "https://zappos.com/",
+      "pages_sha": "0e9e37b2b08bc6dddfa345fdbd6756402949bbccc7afecd185b135d95c2c17a0",
+      "answers": {
+        "sells_online": "yes",
+        "fashion_beauty": "yes",
+        "return_window": "yes",
+        "final_sale": "yes",
+        "return_fee": "yes",
+        "other_brands": "yes",
+        "sells_to_business": "no"
+      },
+      "notes": "60 days; final sale items. Borderline: returns are called free, but a restocking fee of up to 50% can apply to returns that break the policy."
+    },
+    {
+      "name": "Klaviyo",
+      "website": "https://klaviyo.com/",
+      "pages_sha": "500f30100cd69f0f36f5ce1b3fd2be9568a34d7185ba456f7f0174148121f91c",
+      "answers": {
+        "sells_online": "unknown",
+        "fashion_beauty": "no",
+        "return_window": "unknown",
+        "final_sale": "unknown",
+        "return_fee": "unknown",
+        "other_brands": "no",
+        "sells_to_business": "yes"
+      },
+      "notes": "Software for businesses. Borderline: plans can be signed up for online, but no shopper products are sold."
+    },
+    {
+      "name": "Loop Returns",
+      "website": "https://loopreturns.com/",
+      "pages_sha": "fb07f68ada81da1b8bd0f4b1875616130b5f9fd67b199cd5306a40771b4f2e07",
+      "answers": {
+        "sells_online": "unknown",
+        "fashion_beauty": "no",
+        "return_window": "unknown",
+        "final_sale": "unknown",
+        "return_fee": "unknown",
+        "other_brands": "no",
+        "sells_to_business": "yes"
+      },
+      "notes": "Software for shops; sold through a demo. Its pages talk about return fees that other shops charge."
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Gymshark",
+      "website": "https://gymshark.com/",
+      "reason": "almost no readable text (the page may need JavaScript)"
+    }
+  ]
+}

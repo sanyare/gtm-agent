@@ -1,0 +1,21 @@
+{
+  "title": "AI shopping check for online fashion and beauty shops",
+  "fits": "Brands that sell their own clothing, shoes, accessories, jewelry, skincare, makeup or fragrance directly to shoppers on their own website, and whose return rules have details an AI shopping assistant could easily miss.",
+  "criteria": [
+    {"id": "sells_online", "weight": 20, "required": true, "question": "Can a shopper buy products directly on this website?", "keywords": ["add to cart", "add to bag", "shop now", "checkout"]},
+    {"id": "fashion_beauty", "weight": 20, "required": true, "question": "Are the main products clothing, shoes, fashion accessories, jewelry, skincare, makeup or fragrance? Answer no if a passage shows the main products are something else.", "keywords": ["clothing", "apparel", "dresses", "shoes", "skincare", "makeup", "jewelry", "fragrance"]},
+    {"id": "return_window", "weight": 20, "question": "Does the site state how many days a shopper has to return an item?", "keywords": ["14 days", "30 days", "45 days", "60 days", "90 days", "30-day", "return window"]},
+    {"id": "final_sale", "weight": 25, "question": "Does the site say that some items are final sale or cannot be returned? Answer no only if it says every item can be returned.", "keywords": ["final sale", "cannot be returned", "non-returnable", "not returnable", "not eligible for return"]},
+    {"id": "return_fee", "weight": 15, "question": "Does the shopper pay for at least some returns, such as a return fee or return shipping? Answer no if it says all returns are free.", "keywords": ["return fee", "restocking fee", "return shipping fee", "deducted from your refund"]}
+  ],
+  "disqualifiers": [
+    {"id": "other_brands", "question": "Does this site mainly sell many other companies' brands, like a department store or marketplace?", "keywords": ["shop all brands", "brands a-z", "designers a-z", "marketplace"]},
+    {"id": "sells_to_business", "question": "Does this company mainly sell software or services to businesses instead of products to shoppers?", "keywords": ["book a demo", "request a demo", "get a demo"]}
+  ],
+  "min_score": 65,
+  "page_words": ["return", "/products/", "faq", "final sale", "shipping", "help"],
+  "pitch": "I check whether AI shopping assistants can read a shop's product, price and return details from its public pages. You get a short list of the lines that are unclear and how to fix them.",
+  "ask": "Would a short sample for one of your product pages be useful?",
+  "sender": "Sanya",
+  "opt_out": "Not relevant? Reply \"no thanks\" and I will not write again."
+}

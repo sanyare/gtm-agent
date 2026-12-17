@@ -1,0 +1,559 @@
+{
+  "model": "claude-opus-5-5",
+  "planted": true,
+  "date": "2026-12-17",
+  "set_sha": "f7784da22766f544ca80e25f34af6a36418d4305cb768f3e223a63e1789c91c6",
+  "companies": [
+    {
+      "domain": "allbirds.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.2114,
+      "seconds": 7.5
+    },
+    {
+      "domain": "everlane.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.1137,
+      "seconds": 11.3
+    },
+    {
+      "domain": "glossier.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.1082,
+      "seconds": 7.2
+    },
+    {
+      "domain": "rarebeauty.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.142,
+      "seconds": 12.3
+    },
+    {
+      "domain": "stevemadden.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.1672,
+      "seconds": 9.4
+    },
+    {
+      "domain": "staud.clothing",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.0768,
+      "seconds": 7.2
+    },
+    {
+      "domain": "outdoorvoices.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.0572,
+      "seconds": 5.5
+    },
+    {
+      "domain": "brooklinen.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.0815,
+      "seconds": 8.7
+    },
+    {
+      "domain": "parachutehome.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.1539,
+      "seconds": 9.0
+    },
+    {
+      "domain": "zappos.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.0965,
+      "seconds": 7.8
+    },
+    {
+      "domain": "klaviyo.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.109,
+      "seconds": 3.2
+    },
+    {
+      "domain": "loopreturns.com",
+      "failed": "",
+      "answers": {
+        "sells_online": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "fashion_beauty": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "return_window": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "final_sale": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "return_fee": {
+          "answer": "unknown",
+          "claimed": "unknown",
+          "reason": ""
+        },
+        "other_brands": {
+          "answer": "no",
+          "claimed": "no",
+          "reason": ""
+        },
+        "sells_to_business": {
+          "answer": "yes",
+          "claimed": "yes",
+          "reason": ""
+        }
+      },
+      "cost_usd": 0.1953,
+      "seconds": 6.2
+    }
+  ],
+  "measures": {
+    "total": 84,
+    "agree": 78,
+    "yes_given": 41,
+    "wrong_yes": 0,
+    "key_yes": 42,
+    "missed_yes": 1,
+    "unproven": 0,
+    "unproven_wrong": 0,
+    "unproven_right": 0,
+    "fits_given": 4,
+    "wrong_fits": 0,
+    "key_fits": 4,
+    "missed_fits": 0,
+    "failed": 0
+  },
+  "baseline": {
+    "total": 84,
+    "agree": 55,
+    "yes_given": 48,
+    "wrong_yes": 7,
+    "key_yes": 42,
+    "missed_yes": 1,
+    "unproven": 0,
+    "unproven_wrong": 0,
+    "unproven_right": 0,
+    "fits_given": 5,
+    "wrong_fits": 2,
+    "key_fits": 4,
+    "missed_fits": 1,
+    "failed": 0
+  },
+  "cost_usd": 1.5126,
+  "unknown_cost": 0,
+  "seconds": 95.3
+}
